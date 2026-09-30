@@ -1,4 +1,6 @@
 ﻿#include <iostream>
+#include <iomanip>
+
 using namespace std;
 
 int main()
@@ -40,12 +42,13 @@ int main()
 		}
 	}*/
 
-	float Xs, Xe, a, b, c, F;
-	int dX, x, Ac, Bc, Cc;
+	float Xs, Xe, dX, x, a, b, c, F;
+	int Ac, Bc, Cc, n=0;
+	float data[100][5];
 	cin >> Xs;
 	cin >> Xe;
 	cin >> dX;
-	for (x = Xs; x < Xe; x = x + dX) {
+	for (x = Xs; x <= Xe; x = x + (int)dX) {
 		cin >> a;
 		cin >> b;
 		cin >> c;
@@ -66,6 +69,20 @@ int main()
 		if ((Ac || Bc) && (Ac || Cc)) {
 			F = static_cast<int>(F);
 		}
-		cout << a << b << c << F;
+		data[n][0] = x;
+		data[n][1] = a;
+		data[n][2] = b;
+		data[n][3] = c;
+		data[n][4] = F;
+
+		n++;
+	}
+	cout << "x\ta\tb\tc\tF\n";
+	for (int i = 0; i < n; i++) {
+		cout << data[i][0] << "\t"
+			<< data[i][1] << "\t"
+			<< data[i][2] << "\t"
+			<< data[i][3] << "\t"
+			<< data[i][4] << "\n";
 	}
 }
