@@ -5,42 +5,42 @@ using namespace std;
 
 int main()
 {
-//    float a, S, V;
-//    cout << "Введите длину ребра куба";
-//    cin >> a;
-//   S = a * a * 6;
-//   V = a * a * a;
-//    cout << "Площадь поверхности куба: " << S;
-//    cout << "Объем куба: " << V;
+    float a, S, V;
+    cout << "Введите длину ребра куба";
+    cin >> a;
+    S = a * a * 6;
+    V = a * a * a;
+    cout << "Площадь поверхности куба: " << S;
+    cout << "Объем куба: " << V;
 
-/*	float x, y, ch1, ch2, ch3;
+
+
+
+	float x, y, ch1, ch2, ch3;
 	cin >> x;
 	cin >> y;
 	ch1 = x + y;
 	ch2 = x - y;
 	ch3 = x * y;
-	if (ch1 > ch2)
-	{
-		if (ch1 > ch3)
-		{
+	if (ch1 > ch2) {
+		if (ch1 > ch3) {
 			cout << ch1;
 		}
-		else
-		{
+		else {
 			cout << ch3;
 		}
 	}
-	else
-	{
-		if (ch2 > ch3)
-		{
+	else {
+		if (ch2 > ch3) {
 			cout << ch2;
 		}
-		else
-		{
+		else {
 			cout << ch3;
 		}
-	}*/
+	}
+
+
+
 
 	float Xs, Xe, dX, x, a, b, c, F;
 	int Ac, Bc, Cc, n=0;
