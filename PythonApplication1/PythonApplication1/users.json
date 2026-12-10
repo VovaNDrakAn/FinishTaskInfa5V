@@ -1,0 +1,34 @@
+[
+  {
+    "name": "123",
+    "email": "3634",
+    "age": 20,
+    "gender": "male",
+    "interests": "Спорт, Музыка",
+    "city": "Екатеринбург"
+  },
+  {
+    "name": "я",
+    "email": "я",
+    "age": 18,
+    "gender": "male",
+    "interests": "Спорт, Музыка",
+    "city": "Москва"
+  },
+  {
+    "name": "234",
+    "email": "123",
+    "age": 18,
+    "gender": "male",
+    "interests": "Спорт, Музыка, Кино",
+    "city": "Москва"
+  },
+  {
+    "name": "56",
+    "email": "45",
+    "age": 18,
+    "gender": "male",
+    "interests": "—",
+    "city": "Новосибирск"
+  }
+]
