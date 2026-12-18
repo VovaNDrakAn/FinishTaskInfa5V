@@ -17,15 +17,15 @@ python -m venv .venv
 
 ### Конвертер
 
-![Конвертер валют](screenshots/converter.png)
+![Конвертер валют](ИтоговаяРабота/screenshots/converter.png)
 
 ### История курса
 
-![График курса за выбранный период](screenshots/history.png)
+![График курса за выбранный период](ИтоговаяРабота/screenshots/history.png)
 
 ### Журнал операций
 
-![Журнал операций](screenshots/log.png)
+![Журнал операций](ИтоговаяРабота/screenshots/log.png)
 
 ## Тесты и покрытие
 
